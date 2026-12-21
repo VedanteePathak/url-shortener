@@ -1,4 +1,11 @@
 package com.devlog.urlshortener.dto;
 
-public record UrlRequest(String originalUrl) {
-}
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+
+public record UrlRequest(
+        @NotBlank(message = "Original URL cannot be blank")
+        @Size(max = 2048, message = "URL cannot exceed 2048 characters")
+        String originalUrl
+) {}
