@@ -59,4 +59,8 @@ public class Url {
     public OffsetDateTime getExpiresAt() {
         return expiresAt;
     }
+
+    public void updateOriginalUrl(String originalUrl) {
+        this.originalUrl = originalUrl;
+    }
 }
